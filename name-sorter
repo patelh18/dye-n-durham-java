@@ -1,0 +1,4 @@
+#!/bin/sh
+# Thin wrapper so the CLI matches the brief: ./name-sorter ./unsorted-names-list.txt
+# Build the image first: docker build -t name-sorter .
+exec docker run --rm -v "$PWD:/data" name-sorter "$@"
